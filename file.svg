@@ -1,0 +1,15 @@
+/**
+ * ENORV BIOLOGICS — Navigation Content
+ * Edit nav items here. No component changes needed.
+ */
+
+export const navLinks = [
+  { label: "About", href: "#about" },
+  { label: "Solutions", href: "#solutions" },
+  { label: "Research", href: "#mission" }, // TODO: Update href when /research page exists
+  { label: "Contact", href: "#contact" },
+] as const;
+
+export const brandName = "ENORV";
+export const brandTagline = "Science. Nature. Innovation.";
+export const ctaLabel = "Get in Touch";

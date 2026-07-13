@@ -1,0 +1,43 @@
+/**
+ * ENORV BIOLOGICS — Design Tokens
+ * Central source of truth for all visual constants.
+ * Update here; all components reflect the change automatically.
+ */
+
+export const colors = {
+  /** Deep forest green — primary brand color */
+  primary: "#004741",
+  /** Accent green — slightly lighter, used for hover/glow states */
+  accent: "#0A6B61",
+  /** Warm sand — main background for light sections */
+  bg: "#F0EDE4",
+  /** Near-black — used for dark section backgrounds */
+  dark: "#111111",
+  /** Muted grey — secondary text */
+  muted: "#7E7E7E",
+  /** Pure white for text on dark/green backgrounds */
+  white: "#FAFAF8",
+} as const;
+
+/**
+ * Fluid type scale using clamp().
+ * Values: clamp(min, preferred, max)
+ */
+export const typeScale = {
+  /** Hero heading — largest display size */
+  hero: "clamp(4rem, 10vw, 9rem)",
+  /** Section headings — primary h2 level */
+  heading: "clamp(2.8rem, 6vw, 5.5rem)",
+  /** Sub-heading — supporting h3 level */
+  subheading: "clamp(1.5rem, 3vw, 2.5rem)",
+  /** Body large — comfortable reading */
+  bodyLg: "clamp(1.1rem, 1.5vw, 1.35rem)",
+  /** Body regular */
+  body: "clamp(0.95rem, 1.2vw, 1.1rem)",
+  /** Label / caption */
+  label: "clamp(0.75rem, 1vw, 0.875rem)",
+} as const;
+
+export const spacing = {
+  sectionPaddingY: "clamp(5rem, 10vw, 9rem)",
+} as const;

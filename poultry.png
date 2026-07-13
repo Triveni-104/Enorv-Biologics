@@ -1,0 +1,12 @@
+import type { NextConfig } from "next";
+
+const nextConfig: NextConfig = {
+  images: {
+    // Optimize all local images using Next.js Image component
+    formats: ["image/webp", "image/avif"],
+    // TODO: Add external image domains here when client provides CDN or external photography URLs
+    // e.g. remotePatterns: [{ protocol: "https", hostname: "images.example.com" }]
+  },
+};
+
+export default nextConfig;

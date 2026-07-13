@@ -1,0 +1,126 @@
+"use client";
+
+import { useRef } from "react";
+import { motion, useInView } from "framer-motion";
+import { statistics } from "@/content/placeholders";
+import FadeUp from "@/components/animations/FadeUp";
+
+/**
+ * Statistics section — warm sand background.
+ * Placeholder stats with count-up animation on scroll entry.
+ * TODO: Replace all stat values with verified company data (see content/placeholders.ts)
+ */
+export default function Statistics() {
+  return (
+    <section
+      id="statistics"
+      style={{
+        background: "var(--color-bg)",
+        padding: "var(--section-py) clamp(1.25rem, 6vw, 4rem)",
+        borderTop: "1px solid rgba(0,0,0,0.06)",
+      }}
+    >
+      <div style={{ maxWidth: 1100, margin: "0 auto" }}>
+        <FadeUp>
+          <p className="eyebrow" style={{ color: "var(--color-accent)", marginBottom: "4rem" }}>
+            Research · Innovation · Impact
+          </p>
+        </FadeUp>
+
+        {/* Stat grid */}
+        <div
+          style={{
+            display: "grid",
+            gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))",
+            gap: "clamp(2rem, 4vw, 4rem)",
+          }}
+        >
+          {/* TODO: Replace ALL stat values with actual verified company data */}
+          {statistics.map((stat, i) => (
+            <FadeUp key={stat.id} delay={i * 0.15}>
+              <StatCard stat={stat} />
+            </FadeUp>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
+
+function StatCard({ stat }: { stat: typeof statistics[0] }) {
+  const ref = useRef<HTMLDivElement>(null);
+  const isInView = useInView(ref, { once: true });
+
+  return (
+    <div
+      ref={ref}
+      style={{
+        borderLeft: "2px solid var(--color-primary)",
+        paddingLeft: "1.75rem",
+      }}
+    >
+      {/* Value */}
+      <motion.p
+        initial={{ opacity: 0, y: 20 }}
+        animate={isInView ? { opacity: 1, y: 0 } : {}}
+        transition={{ duration: 0.6, ease: [0.25, 0.1, 0.25, 1] }}
+        style={{
+          fontFamily: "var(--font-sans)",
+          fontWeight: 800,
+          fontSize: "clamp(3rem, 7vw, 5rem)",
+          letterSpacing: "-0.04em",
+          lineHeight: 1,
+          color: "var(--color-primary)",
+          marginBottom: "0.25rem",
+        }}
+      >
+        {stat.value}
+      </motion.p>
+
+      {/* Label */}
+      <motion.p
+        initial={{ opacity: 0, y: 12 }}
+        animate={isInView ? { opacity: 1, y: 0 } : {}}
+        transition={{ duration: 0.6, delay: 0.1 }}
+        style={{
+          fontFamily: "var(--font-sans)",
+          fontWeight: 700,
+          fontSize: "var(--text-subheading)",
+          color: "var(--color-dark)",
+          letterSpacing: "-0.02em",
+          marginBottom: "0.25rem",
+        }}
+      >
+        {stat.label}
+      </motion.p>
+
+      {/* Sublabel */}
+      <p
+        style={{
+          fontFamily: "var(--font-sans)",
+          fontWeight: 400,
+          fontSize: "var(--text-body)",
+          color: "var(--color-muted)",
+          letterSpacing: "0.02em",
+        }}
+      >
+        {stat.sublabel}
+      </p>
+
+      {/* TODO badge */}
+      <p
+        style={{
+          fontFamily: "var(--font-sans)",
+          fontSize: "0.65rem",
+          color: "var(--color-muted)",
+          opacity: 0.5,
+          marginTop: "0.5rem",
+          letterSpacing: "0.08em",
+        }}
+      >
+        {/* TODO: Replace with verified data */}
+        PLACEHOLDER
+      </p>
+    </div>
+  );
+}

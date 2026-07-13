@@ -1,0 +1,187 @@
+/**
+ * ENORV BIOLOGICS — Placeholder Content
+ *
+ * This file contains ALL editable business content for the website.
+ * The client should only need to edit this file (and later a CMS) —
+ * never the component files.
+ *
+ * TODO markers indicate content that MUST be replaced before launch.
+ */
+
+// ---------------------------------------------------------------------------
+// Hero
+// ---------------------------------------------------------------------------
+export const hero = {
+  line1: "ENORV",
+  line2: "BIOLOGICS",
+  subtitle:
+    "Biological solutions for aquaculture, poultry and human wellness.",
+  cta: "Explore",
+};
+
+// ---------------------------------------------------------------------------
+// About
+// ---------------------------------------------------------------------------
+export const about = {
+  heading: "Who We Are",
+  // TODO: Replace with actual company description from client
+  body: "ENORV BIOLOGICS PVT LTD is a pioneering biotechnology company dedicated to developing biologic-based solutions that improve the health and productivity of aquatic ecosystems, poultry, and human wellbeing. Rooted in science and inspired by nature, we believe the future of health lies in harnessing the power of living organisms.",
+};
+
+// ---------------------------------------------------------------------------
+// Our Focus (bridge section)
+// ---------------------------------------------------------------------------
+export const ourFocus = {
+  eyebrow: "Biotechnology Powered By",
+  words: ["Nature.", "Science.", "Innovation."],
+};
+
+// ---------------------------------------------------------------------------
+// Industries Narrative
+// ---------------------------------------------------------------------------
+export const industries = {
+  opening: "The Science Begins",
+  closing: "One Mission.",
+  items: [
+    {
+      id: "aquaculture",
+      label: "Aquaculture",
+      subtitle:
+        "Biological innovations for healthier aquatic ecosystems.",
+      // TODO: Replace with final high-resolution client photography
+      image: "/images/aquaculture.png",
+      imageAlt: "Healthy shrimp in a teal aquaculture environment",
+      overlayColor: "rgba(0,71,65,0.6)", // teal overlay
+    },
+    {
+      id: "poultry",
+      label: "Poultry",
+      subtitle:
+        "Natural fermentation-based solutions for poultry health and productivity.",
+      // TODO: Replace with final high-resolution client photography
+      image: "/images/poultry.png",
+      imageAlt: "Free-range chickens at golden hour",
+      overlayColor: "rgba(20, 10, 0, 0.55)", // warm dark overlay
+    },
+    {
+      id: "human-wellness",
+      label: "Human Wellness",
+      subtitle:
+        "Science-driven probiotics for a healthier, more vibrant life.",
+      // TODO: Replace with final high-resolution client photography
+      image: "/images/wellness.png",
+      imageAlt: "Multi-generational family living healthily outdoors",
+      overlayColor: "rgba(5, 40, 35, 0.5)", // sage green overlay
+    },
+  ],
+};
+
+// ---------------------------------------------------------------------------
+// Statistics
+// ---------------------------------------------------------------------------
+// TODO: Replace ALL stat values and labels with actual verified company data
+export const statistics = [
+  {
+    id: "years",
+    value: "15+",
+    label: "Years",
+    sublabel: "of Research",
+    // TODO: Replace with verified years of research/operation
+  },
+  {
+    id: "partners",
+    value: "200+",
+    label: "Partners",
+    sublabel: "Worldwide",
+    // TODO: Replace with verified partner count
+  },
+  {
+    id: "products",
+    value: "50+",
+    label: "Products",
+    sublabel: "In Development",
+    // TODO: Replace with verified product count
+  },
+];
+
+// ---------------------------------------------------------------------------
+// Mission
+// ---------------------------------------------------------------------------
+export const mission = {
+  eyebrow: "Our Mission",
+  // TODO: Replace with final approved mission statement from client
+  body: "To produce biologic-based products for aquaculture, poultry applications, and human wellness — creating healthier living through the power of science and nature.",
+  // TODO: Replace mission-art.png with client-approved scientific illustration
+  image: "/images/mission-art.png",
+  imageAlt: "DNA helix and probiotic science illustration",
+};
+
+// ---------------------------------------------------------------------------
+// Solutions (formerly Products)
+// ---------------------------------------------------------------------------
+// TODO: Replace ALL placeholder cards with actual product catalogue from client
+export const solutions = {
+  heading: "Solutions",
+  badge: "Coming Soon",
+  items: [
+    {
+      id: "acava",
+      name: "Acava",
+      category: "Human Wellness",
+      // TODO: Replace with actual product description, specs, and image
+      description: "A probiotic formulation for human wellness. Full details coming soon.",
+    },
+    {
+      id: "poultry-range",
+      name: "Poultry Range",
+      category: "Poultry",
+      // TODO: Replace with actual product description, specs, and image
+      description: "Natural fermentation-based solutions for poultry health. Details coming soon.",
+    },
+    {
+      id: "aquaculture-range",
+      name: "Aquaculture Range",
+      category: "Aquaculture",
+      // TODO: Replace with actual product description, specs, and image
+      description: "Biological innovations for aquatic ecosystems. Details coming soon.",
+    },
+  ],
+};
+
+// ---------------------------------------------------------------------------
+// Careers
+// ---------------------------------------------------------------------------
+// TODO: Replace with careers portal URL and job listings when available
+export const careers = {
+  heading: "We're Growing.",
+  body: "Career opportunities are coming soon. We're looking for passionate scientists, researchers, and innovators to join our mission.",
+  cta: "Express Interest",
+  // TODO: Replace with actual careers portal link or email
+  ctaHref: "mailto:enorvbiologics@gmail.com?subject=Career Enquiry",
+};
+
+// ---------------------------------------------------------------------------
+// Contact
+// ---------------------------------------------------------------------------
+export const contact = {
+  headline: "Let's Build",
+  headlineAccent: "Healthier Futures",
+  headlineSuffix: "Together.",
+  company: "ENORV BIOLOGICS PVT LTD",
+  email: "enorvbiologics@gmail.com",
+  // TODO: Replace with actual phone number
+  phone: null, // set to string when available e.g. "+91 98765 43210"
+  // TODO: Replace with actual registered address
+  address: null, // set to string when available
+};
+
+// ---------------------------------------------------------------------------
+// Footer
+// ---------------------------------------------------------------------------
+export const footer = {
+  brand: "ENORV BIOLOGICS",
+  tagline: "Science.\nNature.\nInnovation.",
+  // TODO: Add social media links when accounts are active
+  socials: [] as { label: string; href: string }[],
+  copyright: `© ${new Date().getFullYear()} ENORV BIOLOGICS PVT LTD. All rights reserved.`,
+};
